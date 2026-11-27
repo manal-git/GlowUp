@@ -101,10 +101,6 @@ export default async function DashboardPage() {
             {upcoming.length === 0 ? (
               <div className="border border-[#C9A84C]/10 bg-[#111111] p-10 text-center">
                 <p className="font-display italic text-xl text-white/30 mb-4">Aucun rendez-vous à venir</p>
-                <Link href="/appointment"
-                  className="inline-block text-[0.62rem] tracking-[.2em] uppercase px-8 py-3 border border-[#C9A84C]/40 text-[#E8C97A] hover:bg-[#C9A84C] hover:text-black transition-all duration-300">
-                  Prendre un rendez-vous
-                </Link>
               </div>
             ) : (
               <div className="space-y-3">
